@@ -1,2 +1,4 @@
 CLAUDE.local.md
 .env
+.DS_Store
+data/raw
