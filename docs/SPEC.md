@@ -1,15 +1,15 @@
-# DocSense - Spec MVP
+# DocSense - MVP Spec
 
-## Problème
-Retrouver une info précise dans une pile de PDF est long : la recherche par mots-clés rate les reformulations.
+## Problem
+Finding a specific piece of information in a stack of PDFs takes a long time: keyword search misses rephrasings.
 
-## Utilisateur
-Une personne qui doit consulter souvent des documents publics (ex. : guides santé au travail).
+## User
+Someone who often needs to consult public documents (e.g. occupational health guides).
 
-## Fonctionnalités du MVP
-1. Ingestion : importer des PDF, les découper en morceaux et stocker leurs embeddings.
-2. Recherche sémantique : trouver les passages les plus proches du sens d'une question.
-3. Questions-réponses : générer une réponse qui cite le document et la page.
+## MVP features
+1. Ingestion: import PDFs, split them into chunks and store their embeddings.
+2. Semantic search: find the passages closest in meaning to a question.
+3. Question answering: generate an answer that cites the document and page.
 
-## Hors périmètre
-Comptes utilisateurs, interface soignée, autres formats que le PDF, mise à jour en temps réel.
+## Out of scope
+User accounts, polished interface, formats other than PDF, real-time updates.
