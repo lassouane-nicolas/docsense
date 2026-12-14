@@ -14,6 +14,10 @@ A learning project for semantic search and source-cited question answering (RAG)
 
 Python, FastAPI, PostgreSQL with pgvector, and an LLM API.
 
+## Architecture
+
+Diagrams (layers, data flow, ingestion classes and sequence) are in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+
 ## Author
 
 Nicolas Lassouane - [github.com/lassouane-nicolas](https://github.com/lassouane-nicolas)
